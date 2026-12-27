@@ -1,0 +1,19 @@
+{
+  "name": "@twiggy-genie/backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/database/seed.js",
+    "build": "node -e \"console.log('Backend ESM ready (no transpilation required)')\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.3",
+    "zod": "^3.24.2"
+  }
+}
